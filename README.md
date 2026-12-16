@@ -2,7 +2,7 @@
 
 Review code for security flaws, not just correctness. Use when reviewing pull requests, AI-generated code, auth or payment changes, or before release. Covers trace data flow; check access control on every endpoint, including the boring read ones; look for secrets, debug endpoints, verbose errors and disabled checks; verify crypto and auth use proven libraries with safe defaults. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/secure-review
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use secure-review when reviewing pull requests, AI-generated code, auth or payme
 
 **Who:** Anyone doing this work with an AI agent, especially when reviewing pull requests, AI-generated code, auth or payment changes, or before release, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Trace data flow: where does input enter, where does it land, what checks it between?. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Trace data flow: where does input enter, where does it land, what checks it between?. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when reviewing pull requests, AI-generated code, auth or payment changes, or before release. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in secure review must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are reviewing pull requests, AI-generated code, auth or payment changes, or before release. A careful run:
 
-1. Trace data flow: where does input enter, where does it land, what checks it between?
-2. Check access control on every endpoint, including the boring read ones.
-3. Look for secrets, debug endpoints, verbose errors and disabled checks left behind.
-4. Verify crypto and auth use proven libraries with safe defaults.
-5. Test negative cases in review: wrong user, tampered ID, replayed request.
-6. Flag risky patterns even outside the diff; note them, do not silently expand scope.
+1. Trace data flow: where does input enter, where does it land, what checks it between?. Evidence noted before moving on.
+2. Check access control on every endpoint, including the boring read ones.. Evidence noted before moving on.
+3. Look for secrets, debug endpoints, verbose errors and disabled checks left behind.. Evidence noted before moving on.
+4. Verify crypto and auth use proven libraries with safe defaults.. Evidence noted before moving on.
+5. Test negative cases in review: wrong user, tampered ID, replayed request.. Evidence noted before moving on.
+6. Flag risky patterns even outside the diff; note them, do not silently expand scope.. Evidence noted before moving on.
 
-The output is the secure review result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the secure-review result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Approving code you did not read is signing a blank cheque.
-- The most dangerous line is the one that looks routine.
-- Teach the reflex: trace data, check access, test negatives.
+- Ignoring this rule: approving code you did not read is signing a blank cheque.
+- Ignoring this rule: the most dangerous line is the one that looks routine.
+- Ignoring this rule: teach the reflex: trace data, check access, test negatives.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the secure review result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 594 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 593 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for secure review: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the secure review work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Approving code you did not read is signing a blank cheque.
-- The most dangerous line is the one that looks routine.
-- Teach the reflex: trace data, check access, test negatives.
+- Rushing past step 1 (trace data flow: where does input enter, where does it land, what checks it between?) because the output already looks finished.
+- Rushing past step 2 (check access control on every endpoint, including the boring read ones.) because the output already looks finished.
+- Rushing past step 3 (look for secrets, debug endpoints, verbose errors and disabled checks left behind.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For secure-review, first protect what cannot be 
 
 Pair secure-review with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
